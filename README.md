@@ -2,7 +2,7 @@
 
 Signed APT repository for [Grafr](https://github.com/giripriyadarshan/grafr) (`amd64` and `arm64` `.deb` packages for Debian/Ubuntu).
 
-**GPG Signing Key Fingerprint:** `CED6C117CF32AC79EDBDF3193A34B258F6DA2BBB`
+**GPG Signing Key Fingerprint:** `A173CC3A041460A76B1B82479BC0192C7B1EE991`
 
 ## Installation
 
