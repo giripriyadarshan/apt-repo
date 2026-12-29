@@ -1,3 +1,21 @@
+Package: git-weld
+Version: 0.1.0-1
+Architecture: arm64
+Maintainer: Giri Priyadarshan <github@services.giripriyadarshan.com>
+Installed-Size: 13231
+Recommends: git
+Filename: pool/main/g/git-weld/git-weld_0.1.0-1_arm64.deb
+Size: 4789108
+MD5sum: e113d50edb4ba7c92cb487817afb9a53
+SHA1: dca3748f913b94b52c94b7c4947a37170cc5d6e4
+SHA256: 321f51944742ea16e7d94b0c5c4ffba2409a23825b8ecd2349f8968d2ed66635
+Section: devel
+Priority: optional
+Homepage: https://giripriyadarshan.github.io/git-weld/
+Description: A semantic Git merge driver with a safe manual-conflict fallback.
+ Resolves overlapping AST-level conflicts using configurable models
+ while falling back to standard diff3 conflict markers whenever uncertain.
+
 Package: grafr
 Version: 0.1.0-1
 Architecture: arm64
