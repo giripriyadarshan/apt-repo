@@ -152,3 +152,20 @@ Homepage: https://grafr.giripriyadarshan.com/
 Description: Local-first W3C semantic codebase graph, architectural control plane,
  and verification oracle for polyglot repositories and external coding agents.
 
+Package: grafr
+Version: 0.2.2-1
+Architecture: amd64
+Maintainer: Giri Priyadarshan <github@services.giripriyadarshan.com>
+Installed-Size: 73215
+Recommends: git
+Filename: pool/main/g/grafr/grafr_0.2.2-1_amd64.deb
+Size: 20652410
+MD5sum: 46826358e8dd9db3667b75a9bfa36572
+SHA1: be5fea9bd292bd1ffe095cd1409eacd1448a1066
+SHA256: 4e1be09182f0d48e5421743638b9aaf37d6f88bed115bd3f9e5e58b4966b0df4
+Section: devel
+Priority: optional
+Homepage: https://grafr.giripriyadarshan.com/
+Description: Local-first W3C semantic codebase graph, architectural control plane,
+ and verification oracle for polyglot repositories and external coding agents.
+
